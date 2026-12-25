@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>Kanran</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; manifest-src 'self'; connect-src https://api.dropboxapi.com https://content.dropboxapi.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><meta name="theme-color" content="#d9ebb9">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="v-setup" hidden></section>
+<section id="v-tree" hidden>
+  <header><select id="project" aria-label="プロジェクト"></select><button id="add" aria-label="ノードを追加">＋</button><button id="find" aria-label="全体検索"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/></svg></button><button id="more" aria-label="メニュー">⋮</button></header>
+  <div id="tree" role="tree"></div>
+</section>
+<section id="v-search" hidden>
+  <header><button class="back" aria-label="戻る">‹</button><input id="gq" type="search" placeholder="全体検索" enterkeyhint="search" autocomplete="off"></header>
+  <div id="gc"></div><div id="gl"></div>
+</section>
+<section id="v-doc" hidden>
+  <header><button class="back" aria-label="戻る">‹</button><div id="title"><b></b><small></small></div><span id="state"></span></header>
+  <div id="scroll"><div id="ed"></div></div>
+  <footer id="tools"><button id="t-bold" aria-label="太字"><b>B</b></button><button id="t-size">標準</button><button id="t-undo" aria-label="元に戻す"><svg viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h10a5 5 0 010 10h-4"/></svg></button><button id="t-redo" aria-label="やり直し"><svg viewBox="0 0 24 24"><path d="M16 5l4 4-4 4M20 9H10a5 5 0 000 10h4"/></svg></button><button id="t-more" aria-label="書式と文章">⋯</button></footer>
+</section>
+<div id="toast" role="status" hidden></div>
+<dialog id="sheet"></dialog><dialog id="box"></dialog>
+<script src="app.js"></script>
+</body></html>
